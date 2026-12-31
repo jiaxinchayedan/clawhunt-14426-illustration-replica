@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>山谷驿站夜景 · 插画复刻 · Visual Coding 参考设计复刻 · 中等</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/replica.css">
+</head>
+<body>
+<header class="topbar">
+  <h1>山谷驿站夜景</h1>
+  <p>分层插画复刻 · 画布 1200×750 · 六个图层 · 42 个基本图形</p>
+</header>
+<main class="stage">
+  <div class="artwork" id="artwork">
+    <svg id="replica" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="山谷驿站夜景插画">
+      <g id="sky" class="layer" data-layer="sky">
+        <rect x="0" y="0" width="1200" height="750" fill="#0b1936"/>
+        <circle cx="930" cy="250" r="96" fill="#152a57"/>
+        <circle cx="150" cy="96" r="3" fill="#f5edc4"/>
+        <circle cx="330" cy="60" r="2" fill="#f5edc4"/>
+        <circle cx="505" cy="150" r="3" fill="#f5edc4"/>
+        <circle cx="690" cy="70" r="2" fill="#f5edc4"/>
+        <circle cx="1110" cy="90" r="4" fill="#f5edc4"/>
+        <ellipse cx="330" cy="196" rx="170" ry="18" fill="#172b5a" stroke="#2a4785" stroke-width="2"/>
+      </g>
+      <g id="moon" class="layer" data-layer="moon">
+        <circle cx="930" cy="250" r="62" fill="#f3e8b4" stroke="#fff8dc" stroke-width="3"/>
+        <circle cx="906" cy="228" r="13" fill="#e0d193"/>
+        <circle cx="944" cy="258" r="8" fill="#e0d193"/>
+        <circle cx="952" cy="222" r="5" fill="#e0d193"/>
+      </g>
+      <g id="ridge" class="layer" data-layer="ridge">
+        <polygon points="0,430 90,372 190,410 310,318 420,396 540,350 640,404 760,336 860,322 975,262 1085,326 1200,296 1200,750 0,750" fill="#21376a"/>
+        <polygon points="0,500 120,452 260,486 400,430 560,492 700,446 860,500 1020,452 1140,480 1200,462 1200,750 0,750" fill="#1a2b54"/>
+        <polygon points="0,560 160,520 330,556 520,512 700,548 900,508 1080,546 1200,520 1200,750 0,750" fill="#131f3f"/>
+      </g>
+      <g id="pines" class="layer" data-layer="pines">
+        <polygon points="0,600 140,588 300,598 470,584 640,596 820,582 980,594 1120,584 1200,590 1200,750 0,750" fill="#0d2726"/>
+        <rect x="142" y="600" width="16" height="52" fill="#3a291e"/>
+        <polygon points="90,612 150,500 210,612" fill="#12403a" stroke="#1c5c4f" stroke-width="2"/>
+        <polygon points="106,540 150,440 194,540" fill="#12403a" stroke="#1c5c4f" stroke-width="2"/>
+        <rect x="303" y="584" width="14" height="44" fill="#3a291e"/>
+        <polygon points="262,596 310,506 358,596" fill="#12403a" stroke="#1c5c4f" stroke-width="2"/>
+        <polygon points="276,540 310,462 344,540" fill="#12403a" stroke="#1c5c4f" stroke-width="2"/>
+        <rect x="1077" y="588" width="16" height="54" fill="#3a291e"/>
+        <polygon points="1022,604 1085,492 1148,604" fill="#12403a" stroke="#1c5c4f" stroke-width="2"/>
+        <polygon points="1038,536 1085,436 1132,536" fill="#12403a" stroke="#1c5c4f" stroke-width="2"/>
+        <rect x="47" y="584" width="10" height="30" fill="#3a291e"/>
+        <polygon points="22,592 52,520 82,592" fill="#0f3833" stroke="#1a5247" stroke-width="2"/>
+        <rect x="450" y="576" width="10" height="30" fill="#3a291e"/>
+        <polygon points="426,584 455,516 484,584" fill="#0f3833" stroke="#1a5247" stroke-width="2"/>
+        <rect x="960" y="574" width="10" height="30" fill="#3a291e"/>
+        <polygon points="936,582 965,514 994,582" fill="#0f3833" stroke="#1a5247" stroke-width="2"/>
+      </g>
+      <g id="cabin" class="layer" data-layer="cabin">
+        <rect x="640" y="520" width="220" height="110" fill="#5d3d28" stroke="#1e130c" stroke-width="3"/>
+        <rect x="800" y="428" width="26" height="72" fill="#4b352b" stroke="#1e130c" stroke-width="3"/>
+        <polygon points="618,524 750,438 882,524" fill="#6f3a2b" stroke="#1e130c" stroke-width="3"/>
+        <rect x="734" y="568" width="38" height="62" fill="#2a1a12" stroke="#1e130c" stroke-width="3"/>
+        <rect x="664" y="548" width="46" height="40" fill="#f8cb6e" stroke="#1e130c" stroke-width="3"/>
+        <rect x="796" y="548" width="46" height="40" fill="#f8cb6e" stroke="#1e130c" stroke-width="3"/>
+      </g>
+      <g id="path" class="layer" data-layer="path">
+        <polygon points="736,630 722,662 696,700 630,750 830,750 778,700 792,662 772,630" fill="#6c5b46"/>
+        <ellipse cx="748" cy="668" rx="14" ry="6" fill="#8f7f68"/>
+        <ellipse cx="742" cy="712" rx="20" ry="8" fill="#8f7f68"/>
+        <rect x="640" y="660" width="8" height="62" fill="#2a1d16" stroke="#1e130c" stroke-width="2"/>
+        <rect x="632" y="636" width="24" height="26" fill="#f8cb6e" stroke="#1e130c" stroke-width="2"/>
+      </g>
+      <g id="design-overlay" style="display: none"></g>
+    </svg>
+  </div>
+  <aside class="panel" id="panel" aria-label="图层面板">
+    <section aria-labelledby="h-layers">
+      <h2 id="h-layers">图层</h2>
+      <ul class="layer-list">
+        <li><label for="toggle-sky"><input type="checkbox" id="toggle-sky" data-layer="sky" checked><span class="swatch" style="background:#0b1936"></span><span class="mono">sky</span><span class="cn">天空</span></label></li>
+        <li><label for="toggle-moon"><input type="checkbox" id="toggle-moon" data-layer="moon" checked><span class="swatch" style="background:#f3e8b4"></span><span class="mono">moon</span><span class="cn">月亮</span></label></li>
+        <li><label for="toggle-ridge"><input type="checkbox" id="toggle-ridge" data-layer="ridge" checked><span class="swatch" style="background:#21376a"></span><span class="mono">ridge</span><span class="cn">远山</span></label></li>
+        <li><label for="toggle-pines"><input type="checkbox" id="toggle-pines" data-layer="pines" checked><span class="swatch" style="background:#0d2726"></span><span class="mono">pines</span><span class="cn">松林</span></label></li>
+        <li><label for="toggle-cabin"><input type="checkbox" id="toggle-cabin" data-layer="cabin" checked><span class="swatch" style="background:#5d3d28"></span><span class="mono">cabin</span><span class="cn">木屋</span></label></li>
+        <li><label for="toggle-path"><input type="checkbox" id="toggle-path" data-layer="path" checked><span class="swatch" style="background:#6c5b46"></span><span class="mono">path</span><span class="cn">小路</span></label></li>
+      </ul>
+    </section>
+    <section aria-labelledby="h-compare">
+      <h2 id="h-compare">对比</h2>
+      <label class="overlay-toggle" for="toggle-overlay"><input type="checkbox" id="toggle-overlay"><span class="legend" aria-hidden="true"></span><span>叠加设计稿</span></label>
+      <p class="hint">叠加层用洋红轮廓画出设计稿每个图形的边线，数据只读 src/design-data.js。</p>
+    </section>
+    <section aria-labelledby="h-annotation">
+      <h2 id="h-annotation">标注</h2>
+      <div class="annotation" id="annotation" aria-live="polite">
+        <p id="ann-hint">把鼠标移到插画的图层上，这里显示它的 id 与标注取值。</p>
+        <dl id="ann-values" hidden>
+          <dt>图层 id</dt><dd id="ann-id"></dd>
+          <dt>外接框</dt><dd class="bbox"><span id="ann-x"></span><span id="ann-y"></span><span id="ann-w"></span><span id="ann-h"></span></dd>
+          <dt>填充色</dt><dd id="ann-fill"></dd>
+          <dt>描边宽度</dt><dd id="ann-stroke"></dd>
+        </dl>
+      </div>
+    </section>
+  </aside>
+</main>
+<script src="src/design-data.js"></script>
+<script src="assets/replica.js"></script>
+</body>
+</html>

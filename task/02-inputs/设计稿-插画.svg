@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 山谷驿站夜景 · 自绘分层设计稿 · 画布 1200×750 · 六个图层 42 个基本图形 · 由 tools/gen_design.py 按取值表生成，请勿手改 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <g id="sky">
+    <rect x="0" y="0" width="1200" height="750" fill="#0b1936"/>
+    <circle cx="930" cy="250" r="96" fill="#152a57"/>
+    <circle cx="150" cy="96" r="3" fill="#f5edc4"/>
+    <circle cx="330" cy="60" r="2" fill="#f5edc4"/>
+    <circle cx="505" cy="150" r="3" fill="#f5edc4"/>
+    <circle cx="690" cy="70" r="2" fill="#f5edc4"/>
+    <circle cx="1110" cy="90" r="4" fill="#f5edc4"/>
+    <ellipse cx="330" cy="196" rx="170" ry="18" fill="#172b5a" stroke="#2a4785" stroke-width="2"/>
+  </g>
+  <g id="moon">
+    <circle cx="930" cy="250" r="62" fill="#f3e8b4" stroke="#fff8dc" stroke-width="3"/>
+    <circle cx="906" cy="228" r="13" fill="#e0d193"/>
+    <circle cx="944" cy="258" r="8" fill="#e0d193"/>
+    <circle cx="952" cy="222" r="5" fill="#e0d193"/>
+  </g>
+  <g id="ridge">
+    <polygon points="0,430 90,372 190,410 310,318 420,396 540,350 640,404 760,336 860,322 975,262 1085,326 1200,296 1200,750 0,750" fill="#21376a"/>
+    <polygon points="0,500 120,452 260,486 400,430 560,492 700,446 860,500 1020,452 1140,480 1200,462 1200,750 0,750" fill="#1a2b54"/>
+    <polygon points="0,560 160,520 330,556 520,512 700,548 900,508 1080,546 1200,520 1200,750 0,750" fill="#131f3f"/>
+  </g>
+  <g id="pines">
+    <polygon points="0,600 140,588 300,598 470,584 640,596 820,582 980,594 1120,584 1200,590 1200,750 0,750" fill="#0d2726"/>
+    <rect x="142" y="600" width="16" height="52" fill="#3a291e"/>
+    <polygon points="90,612 150,500 210,612" fill="#12403a" stroke="#1c5c4f" stroke-width="2"/>
+    <polygon points="106,540 150,440 194,540" fill="#12403a" stroke="#1c5c4f" stroke-width="2"/>
+    <rect x="303" y="584" width="14" height="44" fill="#3a291e"/>
+    <polygon points="262,596 310,506 358,596" fill="#12403a" stroke="#1c5c4f" stroke-width="2"/>
+    <polygon points="276,540 310,462 344,540" fill="#12403a" stroke="#1c5c4f" stroke-width="2"/>
+    <rect x="1077" y="588" width="16" height="54" fill="#3a291e"/>
+    <polygon points="1022,604 1085,492 1148,604" fill="#12403a" stroke="#1c5c4f" stroke-width="2"/>
+    <polygon points="1038,536 1085,436 1132,536" fill="#12403a" stroke="#1c5c4f" stroke-width="2"/>
+    <rect x="47" y="584" width="10" height="30" fill="#3a291e"/>
+    <polygon points="22,592 52,520 82,592" fill="#0f3833" stroke="#1a5247" stroke-width="2"/>
+    <rect x="450" y="576" width="10" height="30" fill="#3a291e"/>
+    <polygon points="426,584 455,516 484,584" fill="#0f3833" stroke="#1a5247" stroke-width="2"/>
+    <rect x="960" y="574" width="10" height="30" fill="#3a291e"/>
+    <polygon points="936,582 965,514 994,582" fill="#0f3833" stroke="#1a5247" stroke-width="2"/>
+  </g>
+  <g id="cabin">
+    <rect x="640" y="520" width="220" height="110" fill="#5d3d28" stroke="#1e130c" stroke-width="3"/>
+    <rect x="800" y="428" width="26" height="72" fill="#4b352b" stroke="#1e130c" stroke-width="3"/>
+    <polygon points="618,524 750,438 882,524" fill="#6f3a2b" stroke="#1e130c" stroke-width="3"/>
+    <rect x="734" y="568" width="38" height="62" fill="#2a1a12" stroke="#1e130c" stroke-width="3"/>
+    <rect x="664" y="548" width="46" height="40" fill="#f8cb6e" stroke="#1e130c" stroke-width="3"/>
+    <rect x="796" y="548" width="46" height="40" fill="#f8cb6e" stroke="#1e130c" stroke-width="3"/>
+  </g>
+  <g id="path">
+    <polygon points="736,630 722,662 696,700 630,750 830,750 778,700 792,662 772,630" fill="#6c5b46"/>
+    <ellipse cx="748" cy="668" rx="14" ry="6" fill="#8f7f68"/>
+    <ellipse cx="742" cy="712" rx="20" ry="8" fill="#8f7f68"/>
+    <rect x="640" y="660" width="8" height="62" fill="#2a1d16" stroke="#1e130c" stroke-width="2"/>
+    <rect x="632" y="636" width="24" height="26" fill="#f8cb6e" stroke="#1e130c" stroke-width="2"/>
+  </g>
+</svg>

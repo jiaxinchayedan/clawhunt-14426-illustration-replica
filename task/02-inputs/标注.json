@@ -1,0 +1,81 @@
+{
+  "canvas": {
+    "width": 1200,
+    "height": 750
+  },
+  "layers": [
+    {
+      "id": "sky",
+      "name": "天空",
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "width": 1200,
+        "height": 750
+      },
+      "fill": "#0b1936",
+      "stroke_width": 2
+    },
+    {
+      "id": "moon",
+      "name": "月亮",
+      "bbox": {
+        "x": 868,
+        "y": 188,
+        "width": 124,
+        "height": 124
+      },
+      "fill": "#f3e8b4",
+      "stroke_width": 3
+    },
+    {
+      "id": "ridge",
+      "name": "远山",
+      "bbox": {
+        "x": 0,
+        "y": 262,
+        "width": 1200,
+        "height": 488
+      },
+      "fill": "#21376a",
+      "stroke_width": 0
+    },
+    {
+      "id": "pines",
+      "name": "松林",
+      "bbox": {
+        "x": 0,
+        "y": 436,
+        "width": 1200,
+        "height": 314
+      },
+      "fill": "#0d2726",
+      "stroke_width": 2
+    },
+    {
+      "id": "cabin",
+      "name": "木屋",
+      "bbox": {
+        "x": 618,
+        "y": 428,
+        "width": 264,
+        "height": 202
+      },
+      "fill": "#5d3d28",
+      "stroke_width": 3
+    },
+    {
+      "id": "path",
+      "name": "小路",
+      "bbox": {
+        "x": 630,
+        "y": 630,
+        "width": 200,
+        "height": 120
+      },
+      "fill": "#6c5b46",
+      "stroke_width": 2
+    }
+  ],
+  "note": "外接框为图层内全部图形几何外接框的并集，单位是 SVG 用户单位（1:1 显示时即像素），不含描边；填充色取自图层的第一个图形（底形）；描边宽度是该图层带描边图形共用的描边宽度，图层内没有带描边图形时为 0。"
+}

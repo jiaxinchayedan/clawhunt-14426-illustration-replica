@@ -1,0 +1,195 @@
+/* 山谷驿站夜景 · 参考成品样式。零外链：字体走系统字体栈，没有图片与外部资源。 */
+:root {
+  color-scheme: dark;
+  --bg: #070d1c;
+  --panel: #0f1a33;
+  --line: #22325a;
+  --text: #dbe4f5;
+  --muted: #8fa0c4;
+  --accent: #f8cb6e;
+  --overlay: #ff4fa3;
+}
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; }
+
+body {
+  padding: 12px;
+  background: var(--bg);
+  color: var(--text);
+  font: 13px/1.5 "Segoe UI", "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", sans-serif;
+}
+
+[hidden] { display: none !important; }
+
+/* 顶栏：标题一行，高 36px，保证 1440×900 视口里插画 1:1 完整显示 */
+.topbar {
+  height: 36px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.topbar p {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 插画在左、图层面板在右，间距 12px；窄视口下插画等比缩小，面板宽度不变 */
+.stage {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.artwork {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+#replica {
+  display: block;
+  width: 100%;
+  max-width: 1200px;
+  height: auto;
+  aspect-ratio: 1200 / 750;
+}
+
+.panel {
+  flex: 0 0 204px;
+  width: 204px;
+  padding: 10px 12px 12px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.panel h2 {
+  margin: 0 0 6px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+.panel section + section {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.layer-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.layer-list label,
+.overlay-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 4px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.layer-list label:hover,
+.overlay-toggle:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+input[type="checkbox"] {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.swatch {
+  flex: none;
+  width: 12px;
+  height: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 2px;
+}
+
+.mono {
+  font-family: Consolas, "Courier New", monospace;
+}
+
+.layer-list .cn {
+  margin-left: auto;
+  color: var(--muted);
+}
+
+.legend {
+  flex: none;
+  width: 18px;
+  height: 0;
+  border-top: 2px solid var(--overlay);
+}
+
+.hint {
+  margin: 6px 4px 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.annotation {
+  min-height: 132px;
+}
+
+.annotation p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.annotation dl {
+  margin: 0;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 10px;
+}
+
+.annotation dt {
+  color: var(--muted);
+}
+
+.annotation dd {
+  margin: 0;
+  font-family: Consolas, "Courier New", monospace;
+  overflow-wrap: anywhere;
+}
+
+.annotation dd.bbox {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 8px;
+}
+
+/* 叠加层：设计稿图形只画洋红轮廓，不盖住下面的插画，也不拦截鼠标 */
+#design-overlay {
+  pointer-events: none;
+}
+
+#design-overlay > g > * {
+  fill-opacity: 0;
+  stroke: var(--overlay);
+  stroke-width: 1.5;
+}
